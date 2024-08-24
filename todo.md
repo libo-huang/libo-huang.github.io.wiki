@@ -1,1 +1,2 @@
-宏定义/函数定义 简化publication更新
+- 宏定义/函数定义 简化publication更新
+- 代码隐藏, label label-keyword, 头像固定: http://yaodi.info/
