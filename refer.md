@@ -6,6 +6,7 @@
 
 网页布局
 - https://yaoyaoliu.web.illinois.edu/
+- https://indussky8.github.io/
 - https://houqb.github.io/
 
 页面风格：
