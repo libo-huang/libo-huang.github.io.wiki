@@ -11,3 +11,7 @@
 
 页面风格：
 - https://dengpingfan.github.io/index.html
+
+域名重组：
+- https://zhouz.dev/
+- https://yaoyaoliu.web.illinois.edu/
