@@ -19,3 +19,7 @@
 - https://zhouz.dev/
 - https://yaoyaoliu.web.illinois.edu/
 - https://xiangyangli-cn.github.io/
+
+
+可以参考的工程
+- https://github.com/tangjyan/zh-cn?tab=readme-ov-file
