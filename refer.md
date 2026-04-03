@@ -1,6 +1,3 @@
-- https://zhouz.dev/
-- https://houqb.github.io/
-- https://xiangyangli-cn.github.io/
 - https://yaoyaoliu.web.illinois.edu/
 
 Project
@@ -16,12 +13,10 @@ Project
 
 页面风格：
 - https://dengpingfan.github.io/index.html
-- https://xiangyangli-cn.github.io/
 
 域名重组：
 - https://zhouz.dev/
 - https://yaoyaoliu.web.illinois.edu/
-- https://xiangyangli-cn.github.io/
 
 
 可以参考的工程
